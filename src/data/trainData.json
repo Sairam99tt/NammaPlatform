@@ -1,0 +1,122 @@
+{
+  "stations": [
+    {
+      "id": "1",
+      "name": "Hubballi Junction (ಹುಬ್ಬಳ್ಳಿ)",
+      "trains": [
+        {
+          "id": "101",
+          "name": "Rani Chennamma Express",
+          "platform": "2",
+          "time": "10:30 AM",
+          "announcement": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎರಡಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "Ladies", "S1", "S2", "S3", "S4", "S5", "B1", "A1"]
+        },
+        {
+          "id": "102",
+          "name": "Siddhaganga Intercity",
+          "platform": "1",
+          "time": "11:15 AM",
+          "announcement": "ಸಿದ್ದಗಂಗಾ ಇಂಟರ್‌ಸಿಟಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "General", "C1", "C2", "D1", "D2", "General"]
+        },
+        {
+          "id": "103",
+          "name": "UBL-SBC Express",
+          "platform": "3",
+          "time": "12:00 PM",
+          "announcement": "ಹುಬ್ಬಳ್ಳಿ-ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಮೂರಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "S1", "S2", "S3", "B1", "General"]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Dharwad (ಧಾರವಾಡ)",
+      "trains": [
+        {
+          "id": "201",
+          "name": "Vande Bharat Express",
+          "platform": "1",
+          "time": "09:45 AM",
+          "announcement": "ವಂದೇ ಭಾರತ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "C1", "C2", "C3", "C4", "C5", "C6", "C7", "Engine"]
+        },
+        {
+          "id": "202",
+          "name": "Dharwad Passenger",
+          "platform": "2",
+          "time": "02:30 PM",
+          "announcement": "ಧಾರವಾಡ ಪ್ಯಾಸೆಂಜರ್ ರೈಲು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎರಡಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "General", "General", "General", "General"]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Belagavi (ಬೆಳಗಾವಿ)",
+      "trains": [
+        {
+          "id": "301",
+          "name": "Belagavi SF Express",
+          "platform": "1",
+          "time": "08:00 AM",
+          "announcement": "ಬೆಳಗಾವಿ ಸೂಪರ್ ಫಾಸ್ಟ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "Ladies", "S1", "S2", "S3", "B1", "B2", "A1"]
+        },
+        {
+          "id": "302",
+          "name": "Miraj Passenger",
+          "platform": "3",
+          "time": "11:30 AM",
+          "announcement": "ಮಿರಜ್ ಪ್ಯಾಸೆಂಜರ್ ರೈಲು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಮೂರಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "General", "General", "General"]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Mysuru (ಮೈಸೂರು)",
+      "trains": [
+        {
+          "id": "401",
+          "name": "Tipu Sultan Express",
+          "platform": "6",
+          "time": "11:30 AM",
+          "announcement": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಆರಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "C1", "C2", "D1", "D2", "D3", "General"]
+        },
+        {
+          "id": "402",
+          "name": "Chamundi Express",
+          "platform": "1",
+          "time": "06:45 PM",
+          "announcement": "ಚಾಮುಂಡಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "General", "C1", "C2", "C3", "General"]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Bengaluru (ಬೆಂಗಳೂರು)",
+      "trains": [
+        {
+          "id": "501",
+          "name": "SBC-UBL Intercity",
+          "platform": "10",
+          "time": "01:00 PM",
+          "announcement": "ಬೆಂಗಳೂರು-ಹುಬ್ಬಳ್ಳಿ ಇಂಟರ್‌ಸಿಟಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಹತ್ತಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "General", "C1", "C2", "C3", "D1", "D2", "General"]
+        },
+        {
+          "id": "502",
+          "name": "Shatabdi Express",
+          "platform": "7",
+          "time": "06:00 AM",
+          "announcement": "ಶತಾಬ್ದಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಏಳಕ್ಕೆ ಬರಲಿದೆ.",
+          "coaches": ["Engine", "E1", "E2", "C1", "C2", "C3", "C4", "C5", "Engine"]
+        }
+      ]
+    }
+  ]
+}
